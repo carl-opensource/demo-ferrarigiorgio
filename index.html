@@ -90,7 +90,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.02}
 
 /* brands */
 .tabs{display:inline-flex;position:relative;background:#fff;border-radius:999px;padding:5px;box-shadow:0 0 0 1px var(--line)}
-.tabs button{position:relative;z-index:1;padding:11px 22px;border-radius:999px;font-weight:600;font-size:15px;color:var(--muted);transition:color .3s}
+.tabs button{white-space:nowrap;position:relative;z-index:1;padding:11px 22px;border-radius:999px;font-weight:600;font-size:15px;color:var(--muted);transition:color .3s}
 .tabs button[aria-selected=true]{color:#fff}
 .tabs .ind{position:absolute;top:5px;bottom:5px;left:0;border-radius:999px;background:var(--ink);transition:transform .45s cubic-bezier(.2,.8,.1,1),width .45s cubic-bezier(.2,.8,.1,1)}
 .bp{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(24px,4vw,64px);align-items:start;margin-top:36px}
@@ -141,7 +141,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.02}
 .ddb b{font-size:15.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .ddb svg{position:absolute;right:16px;top:50%;width:14px;height:14px;margin-top:-7px;transition:transform .3s}
 .ddb[aria-expanded=true] svg{transform:rotate(180deg)}
-.ddl{position:absolute;z-index:30;top:calc(100% + 8px);left:0;right:0;min-width:220px;max-height:290px;overflow:auto;list-style:none;background:#fff;border-radius:16px;padding:6px;box-shadow:0 24px 60px -20px rgba(0,0,0,.35),0 0 0 1px var(--line);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top;pointer-events:none;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.1,1)}
+.ddl{position:absolute;z-index:30;top:calc(100% + 8px);left:0;right:0;max-height:290px;overflow:auto;list-style:none;background:#fff;border-radius:16px;padding:6px;box-shadow:0 24px 60px -20px rgba(0,0,0,.35),0 0 0 1px var(--line);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top;pointer-events:none;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.1,1)}
 .dd.open .ddl{opacity:1;transform:none;pointer-events:auto}
 .ddl li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;cursor:pointer;font-weight:500;font-size:15px;color:var(--ink)}
 .ddl li:hover,.ddl li.act{background:var(--paper)}
